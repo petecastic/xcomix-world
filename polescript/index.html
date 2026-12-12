@@ -46,6 +46,13 @@
     #result.bad { color:#ffb3c6; }
     details summary { cursor:pointer; font-weight:800; color:var(--gold); }
     details p { margin-top:10px; color:var(--muted); }
+    #season[hidden] { display:none; }
+    #season .next { color:var(--gold); font-weight:800; }
+    #season .res, .card .res { margin:12px 0 0; font-weight:800; min-height:1.5em; }
+    .res.good { color:#7dff5a; font-size:1.2rem; }
+    .res.bad { color:#ffb3c6; }
+    #season input { margin-bottom:10px; width:100%; }
+    #season form label { flex:1 1 100%; margin:0 0 -4px; }
     footer { margin-top:26px; text-align:center; color:#8d86a3; font-size:.78rem; }
     footer a { color:#b9b2cc; }
   </style>
@@ -57,6 +64,8 @@
       <h1>Pole <span>Script</span></h1>
       <p class="sub">Puzzle No. 2 &middot; The Live Wire</p>
     </header>
+
+    <div id="season" hidden></div>
 
     <p class="story">Night crews on Route 13 left notes under the crossarms, up where only somebody who was actually climbing would ever see them. Chalk washed off in the rain and the radio only worked when it felt like it, so they scratched their messages into the poles instead. Nobody outside the crew could read them. Then somebody found the alphabet.</p>
     <p class="story">This is the hard one. The poles are written in Pole Script, but every letter was pushed along the alphabet first. Read the poles, find the secret word, and push the letters back.</p>
@@ -94,6 +103,7 @@
 
     <footer>&copy; 2026 Petecastic Productions LLC &middot; <a href="/">Back to X-COMIX</a></footer>
   </div>
+  <script src="season.js" defer></script>
   <script>
   (function () {
     // Only a fingerprint of the answer is kept here, never the answer itself.

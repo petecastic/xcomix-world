@@ -1,0 +1,66 @@
+{
+ "intro": "A new coded comic page every week, written in Pole Script. Decode this week's message, type it in, and keep your answers: after four weeks, there is a finale.",
+ "weeks": [
+  {
+   "n": 1,
+   "title": "The Crossarm Code",
+   "beat": "Fog on Route 13: a scratched work order sends Tony, the Overnight Guys and Dkorn to pole 13.",
+   "hint": "Read every page in order. The big message on page 6 is shifted, and its secret word is hiding earlier in the story.",
+   "images": [
+    "s1/wk1-1.bin",
+    "s1/wk1-2.bin",
+    "s1/wk1-3.bin",
+    "s1/wk1-4.bin",
+    "s1/wk1-5.bin",
+    "s1/wk1-6.bin",
+    "s1/wk1-7.bin"
+   ],
+   "hash": "e8008fcc6f24a974a0b5aa643c5801d25fc64b49a8b0a0040a468c2f2186bbc4",
+   "release": "2026-12-19T09:00:00-05:00",
+   "key": ""
+  },
+  {
+   "n": 2,
+   "title": "Truck Numbers",
+   "beat": "Past midnight in the Wawa lot, the five night-crew trucks all show up with unit numbers nobody painted on.",
+   "hint": "The note is shifted again, and this week the secret word is on the trucks. They are numbered by the alphabet.",
+   "images": [
+    "s1/wk2-1.bin"
+   ],
+   "hash": "145dca011605965ea722d2c8ae7e1b95ee54ce2333bc997e132589eaef86e960",
+   "release": "2026-12-26T09:00:00-05:00",
+   "key": ""
+  },
+  {
+   "n": 3,
+   "title": "Bear Knows",
+   "beat": "Dawn behind the diner: Bear won't leave a pole, and its tag is in the old arm-and-light code.",
+   "hint": "The tag uses the old arm-and-light code from Week 1. This time there are no gaps between the words.",
+   "images": [
+    "s1/wk3-1.bin"
+   ],
+   "hash": "143ed05f766ba03678597f51b5f0ea7049b7b9ecc247aa2b22e877a5dd17ce7e",
+   "release": "2027-01-02T09:00:00-05:00",
+   "key": ""
+  },
+  {
+   "n": 4,
+   "title": "Pole Zero",
+   "beat": "At dusk the crew follows Bear to the oldest pole on Route 13, scratched top to bottom, and Tony's dash note says how to read it.",
+   "hint": "The secret word is made of two old words. Tony's dash note says which ones.",
+   "images": [
+    "s1/wk4-1.bin"
+   ],
+   "hash": "e73492afd0ced98550a1b55da530afe5357217bca25c06036376ad27fbc544cf",
+   "release": "2027-01-09T09:00:00-05:00",
+   "key": ""
+  }
+ ],
+ "finale": {
+  "on": false,
+  "title": "All Lights On",
+  "file": "s1/finale.bin",
+  "hash": "64c35d7ec71b0651f299346543d5dfc35a68f748d529141620607ed1d217f7c9",
+  "intro": "You solved all four. Type each week's message to open the last note. Its key is long this time: the four secret words, one after the other, in the order you found them."
+ }
+}
