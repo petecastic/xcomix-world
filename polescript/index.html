@@ -46,6 +46,10 @@
     #result.bad { color:#ffb3c6; }
     details summary { cursor:pointer; font-weight:800; color:var(--gold); }
     details p { margin-top:10px; color:var(--muted); }
+    .nav3 { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+    .nav3 a { flex:1 1 200px; text-align:center; text-decoration:none; font-weight:800; color:var(--ink); background:var(--card); border:3px solid #000; border-radius:12px; padding:12px; }
+    .nav3 a.here { color:var(--gold); border-color:var(--gold); }
+    .nav3 small { display:block; font-weight:600; color:var(--muted); margin-top:2px; }
     footer { margin-top:26px; text-align:center; color:#8d86a3; font-size:.78rem; }
     footer a { color:#b9b2cc; }
   </style>
@@ -58,8 +62,13 @@
       <p class="sub">Puzzle No. 2 &middot; The Live Wire</p>
     </header>
 
+    <nav class="nav3" aria-label="Pole Script puzzles">
+      <a href="/polescript/" class="here" aria-current="page">Puzzle No. 2<small>The Live Wire</small></a>
+      <a href="/polescript/3/">Puzzle No. 3<small>The Long Way Home &middot; new</small></a>
+    </nav>
+
     <p class="story">Night crews on Route 13 left notes under the crossarms, up where only somebody who was actually climbing would ever see them. Chalk washed off in the rain and the radio only worked when it felt like it, so they scratched their messages into the poles instead. Nobody outside the crew could read them. Then somebody found the alphabet.</p>
-    <p class="story">This is the hard one. The poles are written in Pole Script, but every letter was pushed along the alphabet first. Read the poles, find the secret word, and push the letters back.</p>
+    <p class="story">Puzzle No. 2 is the Live Wire. The poles are written in Pole Script, but every letter was pushed along the alphabet first. Read the poles, find the secret word, and push the letters back.</p>
 
     <section class="card" aria-labelledby="az">
       <h2 id="az">1. The alphabet</h2>
