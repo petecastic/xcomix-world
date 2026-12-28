@@ -1,5 +1,5 @@
 /* App shell for X-COMIX. HTML is network-first so a published edit shows up on the next visit. */
-var CACHE = 'x-comix-shell-v2';
+var CACHE = 'x-comix-shell-v3';
 
 var PRECACHE = [
   '/',
@@ -8,7 +8,9 @@ var PRECACHE = [
   '/manifest.webmanifest',
   '/pwa.js',
   '/assets/logo.webp',
-  '/assets/logo.jpg'
+  '/assets/logo.jpg',
+  '/assets/series1-pack.webp',
+  '/assets/series1-pack.jpg'
 ];
 
 self.addEventListener('install', function (event) {
