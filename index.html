@@ -110,11 +110,15 @@
       flex-direction: column;
       align-items: center;
     }
-    .logo {
+    .wrap > picture {
+      display: block;
       width: min(72%, 280px);
+    }
+    .logo {
+      width: 100%;
       height: auto;
       display: block;
-      margin: 4px 0 0;
+      margin: 4px auto 0;
     }
     header {
       text-align: center;
@@ -158,7 +162,10 @@
       text-transform: uppercase;
       border: 2px solid #3a3158;
       border-radius: 999px;
-      padding: 8px 12px;
+      padding: 12px 14px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
     }
     .jump a:hover, .jump a:focus-visible { border-color: var(--gold); }
     nav.hub {
@@ -168,7 +175,7 @@
       gap: 12px;
       margin: 20px 0 0;
     }
-    a.btn, span.btn {
+    a.btn {
       display: block;
       width: 100%;
       text-decoration: none;
@@ -193,13 +200,13 @@
       transform: translate(2px, 2px);
       box-shadow: 2px 2px 0 var(--pink);
     }
-    a.btn strong, span.btn strong {
+    a.btn strong {
       display: block;
       font: 900 1.15rem/1.1 Impact, Haettenschweiler, "Arial Black", sans-serif;
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
-    a.btn small, span.btn small {
+    a.btn small {
       display: block;
       margin-top: 4px;
       font: 650 0.82rem/1.2 system-ui, sans-serif;
@@ -211,13 +218,6 @@
     a.btn.story { background: linear-gradient(#ffe56a, #ffd400); }
     a.btn.drop { background: linear-gradient(#ff7aa2, #ff2e63); color: #fff; }
     a.btn.drop small { color: #ffe6ee; }
-    span.btn.soon {
-      background: #2a2344;
-      color: #c9c3d8;
-      box-shadow: 4px 4px 0 #5a5278;
-      cursor: not-allowed;
-    }
-    span.btn.soon small { color: #9b94b0; }
     section.panel {
       width: 100%;
       margin-top: 28px;
@@ -307,7 +307,10 @@
       border: 2px solid #000;
       border-radius: 10px;
       background: #2b2348;
-      padding: 8px 10px;
+      padding: 12px 12px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
     }
     a.chip:hover { background: #3a315c; }
     details.receipts {
@@ -371,18 +374,13 @@
       letter-spacing: 0.04em;
       color: var(--gold);
     }
-    .note {
-      margin: 10px 0 0;
-      color: #9b94b0;
-      font-size: 0.82rem;
-    }
     footer {
       margin-top: 22px;
       text-align: center;
       color: #8d86a3;
       font-size: 0.78rem;
     }
-    footer a { color: #b9b2cc; }
+    footer a { color: #b9b2cc; display: inline-block; padding: 8px 4px; }
     @media (min-width: 720px) {
       nav.hub, .cta-row { grid-template-columns: 1fr 1fr; }
       .chains { grid-template-columns: 1fr 1fr 1fr; }
@@ -403,7 +401,7 @@
     <header>
       <h1>X-<span>COMIX</span></h1>
       <p class="studio">Petecastic Productions</p>
-      <p class="intro">Original comix from Petecastic Productions. The Thirteenth Pole first drop is live, Series 1 foil boosters are next, and the arcade never closes. See you in another timeline.</p>
+      <p class="intro">Original comix from Petecastic Productions. The Thirteenth Pole first drop is live, Series 1 foil boosters are in the shop, and the arcade never closes. See you in another timeline.</p>
       <div class="jump" aria-label="On this page">
         <a href="#drop">Live drop</a>
         <a href="#packs">Foil packs</a>
@@ -538,16 +536,10 @@
             <li>6 Commons, 3 Uncommons, 1 Rare / Chase Hit</li>
             <li>Printed through The Game Crafter</li>
           </ul>
-          <!--
-            GAME_CRAFTER_SHOP_URL
-            Paste the live https://www.thegamecrafter.com/games/... link into the
-            constant below when the listing is up. Leave it empty to keep Coming soon.
-          -->
-          <span class="btn soon" id="pack-shop" role="link" aria-disabled="true">
-            <strong>Shop coming soon</strong>
-            <small>Game Crafter listing drops next</small>
-          </span>
-          <p class="note">The buy button stays parked until the live Game Crafter shop URL is in.</p>
+          <a class="btn shop" id="pack-shop" href="https://www.thegamecrafter.com/games/x-comix-series-1-booster-pack">
+            <strong>Buy Series 1 Foil Pack</strong>
+            <small>$14.99 · 10 randomized cards from the 78-card Series 1 minted NFT pool · 6 Common / 3 Uncommon / 1 Rare or Chase Hit</small>
+          </a>
         </div>
       </div>
     </section>
@@ -572,19 +564,5 @@
     </nav>
     <footer>© 2026 Petecastic Productions LLC · <a href="/about.html">About</a></footer>
   </div>
-  <script>
-    // Drop the live Game Crafter shop URL here when the listing is up.
-    var GAME_CRAFTER_SHOP_URL = "";
-    (function () {
-      var slot = document.getElementById("pack-shop");
-      if (!slot || !GAME_CRAFTER_SHOP_URL) return;
-      var link = document.createElement("a");
-      link.className = "btn shop";
-      link.id = "pack-shop";
-      link.href = GAME_CRAFTER_SHOP_URL;
-      link.innerHTML = "<strong>Buy a foil pack</strong><small>$14.99 · The Game Crafter</small>";
-      slot.replaceWith(link);
-    })();
-  </script>
 </body>
 </html>
